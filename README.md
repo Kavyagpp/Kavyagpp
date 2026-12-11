@@ -1,6 +1,6 @@
 <h1 align="center">KAVYA G P</h1>
 
-<h3 align="center">Software Engineer | Full-Stack Developer</h3>
+<h3 align="center">Software Engineer | Full-Stack Developer | QA Testing </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+ideas+into+working+software;Exploring+full-stack+development;Learning+DSA+and+software+design;Code.+Debug.+Learn.+Repeat." alt="Developer introduction"/>
