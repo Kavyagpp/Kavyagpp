@@ -28,7 +28,7 @@
 
 ```text
 Education  : Master of Computer Applications (MCA)
-Interests  : Software Engineering, Full-Stack Development
+Interests  : Software Engineering, Full-Stack Development,Software testing and QA.
 Approach   : Understand. Design. Develop. Improve.
 ```
 
